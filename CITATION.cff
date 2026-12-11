@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "$\\mathrm{Aut}(V, J)$-Orbits and Invariant Subspaces of Bi-Poisson Vector Spaces (arXiv:1804.03737v2)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/bipoisson-orbits-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

@@ -1,0 +1,23 @@
+{
+  "title": "$\\mathrm{Aut}(V, J)$-Orbits and Invariant Subspaces of Bi-Poisson Vector Spaces (arXiv:1804.03737v2)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles classification of vector orbits and Grassmannian fixed points ($\\mathrm{Aut}(V, J)$-invariant subspaces) for Problem 5.2 of Bolsinov, Matveev, Miranda, and Tabachnikov, Open Problems, Questions, and Challenges in Finite-Dimensional Integrable Systems (arXiv:1804.03737v2, ARXM-30141).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1804.03737",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
