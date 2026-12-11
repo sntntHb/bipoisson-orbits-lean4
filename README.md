@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234797-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4797)
 [![Verify Lean 4](https://github.com/sntntHb/bipoisson-orbits-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bipoisson-orbits-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076118.svg)](https://doi.org/10.5281/zenodo.25076118)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles classification of vector orbits and Grassmannian fixed points ($\mathrm{Aut}(V, J)$-invariant subspaces) for **Problem 5.2** of Bolsinov, Matveev, Miranda, and Tabachnikov, *Open Problems, Questions, and Challenges in Finite-Dimensional Integrable Systems* (`arXiv:1804.03737v2`, `ARXM-30141`).
 
